@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PY QR Ticket</string>
+    <string name="demo_fare_disclaimer">Demo fare, not official</string>
+    <string name="nav_passenger">Passenger</string>
+    <string name="nav_scanner">Scanner</string>
+    <string name="nav_stations">Stations</string>
+    <string name="cd_swap_stations">Swap origin and destination stations</string>
+    <string name="cd_server_settings">Server and public key settings</string>
+    <string name="cd_teaching_guide">How it works and security guide</string>
+    <string name="cd_ticket_qr">Signed ticket QR code</string>
+    <string name="cd_copy_ticket_id">Copy ticket ID</string>
+    <string name="cd_toggle_torch">Toggle camera flashlight</string>
+    <string name="cd_manual_verify">Verify ticket payload text</string>
+    <string name="cd_clear_logs">Clear local scan log and used ticket IDs</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_search">Search stations</string>
+    <string name="cd_clear_search">Clear search</string>
+</resources>

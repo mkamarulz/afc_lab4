@@ -1,0 +1,6 @@
+{
+  "name": "PY QR Ticket",
+  "description": "Teaching demo of ECDSA-signed QR ticketing along the 36 operating stations of the MRT Putrajaya Line, featuring Passenger, Scanner, and Station Directory modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
